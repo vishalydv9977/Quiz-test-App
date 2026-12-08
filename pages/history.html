@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz History | QuizTest</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-slate-50">
+
+    <nav class="bg-white border-b border-slate-200 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+            <a href="../index.html" class="text-2xl font-bold text-blue-600">
+                QuizTest
+            </a>
+
+            <div class="flex items-center gap-5">
+                <a href="dashboard.html" class="text-slate-600 hover:text-blue-600">
+                    Dashboard
+                </a>
+
+                <a href="login.html"
+                    class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                    Logout
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-10">
+
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-slate-800">
+                Quiz History
+            </h1>
+
+            <p class="text-slate-500 mt-2">
+                Track your previous quiz attempts and performance.
+            </p>
+        </div>
+
+        <!-- Summary -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <p class="text-slate-500 text-sm">Total Attempts</p>
+                <h2 id="totalAttempts" class="text-3xl font-bold mt-3">0</h2>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <p class="text-slate-500 text-sm">Average Score</p>
+                <h2 id="averageScore" class="text-3xl font-bold text-blue-600 mt-3">0%</h2>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <p class="text-slate-500 text-sm">Best Score</p>
+                <h2 id="bestScore" class="text-3xl font-bold text-green-600 mt-3">0%</h2>
+            </div>
+
+        </div>
+
+        <!-- History Table -->
+        <div class="bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden">
+
+            <div class="p-6 border-b border-slate-100">
+                <h2 class="text-xl font-bold text-slate-800">
+                    Previous Attempts
+                </h2>
+            </div>
+
+            <div class="overflow-x-auto">
+
+                <table class="w-full text-left">
+
+                    <thead class="bg-slate-50 text-slate-600 text-sm">
+                        <tr>
+                            <th class="p-4">Category</th>
+                            <th class="p-4">Difficulty</th>
+                            <th class="p-4">Score</th>
+                            <th class="p-4">Percentage</th>
+                            <th class="p-4">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historyTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div id="emptyMessage" class="hidden text-center py-12">
+
+                <div class="text-5xl mb-3">📋</div>
+
+                <h3 class="text-lg font-semibold text-slate-700">
+                    No Quiz History Found
+                </h3>
+
+                <p class="text-slate-500 mt-2">
+                    Complete a quiz to see your history here.
+                </p>
+
+                <a href="categories.html"
+                    class="inline-block mt-5 bg-blue-600 text-white px-6 py-3 rounded-lg">
+                    Start Quiz
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="mt-8">
+            <a href="dashboard.html" class="text-blue-600 font-semibold">
+                ← Back to Dashboard
+            </a>
+        </div>
+
+    </main>
+
+    <script src="../js/history.js"></script>
+
+</body>
+</html>

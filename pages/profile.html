@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Quiz Test</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-slate-50">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+            <a href="../index.html" class="text-2xl font-bold text-blue-600">
+                QuizTest
+            </a>
+
+            <div class="flex items-center gap-5">
+                <a href="dashboard.html"
+                    class="text-slate-600 hover:text-blue-600">
+                    Dashboard
+                </a>
+
+                <a href="login.html"
+                    class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                    Logout
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <!-- Page Heading -->
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-slate-800">
+                My Profile
+            </h1>
+
+            <p class="text-slate-500 mt-2">
+                Manage your personal information and track your quiz performance.
+            </p>
+        </div>
+
+        <!-- Profile Card -->
+        <section class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm">
+
+            <div class="flex flex-col sm:flex-row items-center gap-5 mb-8">
+
+                <div class="w-24 h-24 rounded-full bg-blue-100 flex items-center justify-center text-4xl">
+                    👨‍🎓
+                </div>
+
+                <div class="text-center sm:text-left">
+                    <h2 class="text-2xl font-bold text-slate-800">
+                        Student Name
+                    </h2>
+
+                    <p class="text-slate-500 mt-1">
+                        QuizTest Student
+                    </p>
+                </div>
+
+            </div>
+
+            <hr class="border-slate-200 mb-8">
+
+            <!-- Personal Information -->
+            <h3 class="text-xl font-bold text-slate-800 mb-5">
+                Personal Information
+            </h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                <div>
+                    <label class="block text-sm font-medium text-slate-600 mb-2">
+                        Full Name
+                    </label>
+
+                    <input type="text"
+                        id="profileName"
+                        placeholder="Enter your name"
+                        class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-slate-600 mb-2">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                        id="profileEmail"
+                        placeholder="Enter your email"
+                        class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+                </div>
+
+            </div>
+
+            <button id="saveProfileBtn"
+                class="mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                Save Changes
+            </button>
+
+            <p id="profileMessage" class="text-sm mt-3"></p>
+
+        </section>
+
+        <!-- Quiz Statistics -->
+        <section class="mt-8">
+
+            <h2 class="text-2xl font-bold text-slate-800 mb-5">
+                Quiz Statistics
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+
+                <div class="bg-white border border-slate-200 rounded-xl p-6">
+                    <p class="text-slate-500 text-sm">
+                        Total Quizzes
+                    </p>
+
+                    <h3 id="totalQuizzes"
+                        class="text-3xl font-bold text-slate-800 mt-3">
+                        0
+                    </h3>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl p-6">
+                    <p class="text-slate-500 text-sm">
+                        Average Score
+                    </p>
+
+                    <h3 id="averageScore"
+                        class="text-3xl font-bold text-blue-600 mt-3">
+                        0%
+                    </h3>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl p-6">
+                    <p class="text-slate-500 text-sm">
+                        Best Score
+                    </p>
+
+                    <h3 id="bestScore"
+                        class="text-3xl font-bold text-green-600 mt-3">
+                        0%
+                    </h3>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../js/profile.js"></script>
+
+</body>
+</html>

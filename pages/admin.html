@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | QuizTest</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-slate-50">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+            <a href="../index.html" class="text-2xl font-bold text-blue-600">
+                QuizTest
+            </a>
+
+            <div class="flex items-center gap-5">
+
+                <span class="hidden sm:block text-slate-600 font-medium">
+                    Admin Panel
+                </span>
+
+                <button id="logoutBtn" class="bg-red-500 text-white px-5 py-2 rounded-lg hover:bg-red-600">
+                    Logout
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-10">
+
+        <!-- Welcome -->
+        <section class="mb-10">
+            <h1 class="text-3xl font-bold text-slate-800">
+                Admin Dashboard
+            </h1>
+
+            <p class="text-slate-500 mt-2">
+                Manage quizzes, questions and categories from one place.
+            </p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <p class="text-slate-500 text-sm">Total Students</p>
+                <h2 id="totalStudents" class="text-3xl font-bold text-blue-600 mt-3">0</h2>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <p class="text-slate-500 text-sm">Total Quiz Attempts</p>
+                <h2 id="totalAttempts" class="text-3xl font-bold text-green-600 mt-3">0</h2>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <p class="text-slate-500 text-sm">Total Questions</p>
+                <h2 id="totalQuestions" class="text-3xl font-bold text-purple-600 mt-3">0</h2>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <p class="text-slate-500 text-sm">Categories</p>
+                <h2 class="text-3xl font-bold text-orange-600 mt-3">4</h2>
+            </div>
+
+        </section>
+
+        <!-- Management -->
+        <section>
+
+            <h2 class="text-2xl font-bold text-slate-800 mb-6">
+                Management
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Manage Questions -->
+                <a href="manage-questions.html"
+                    class="block bg-white p-6 rounded-xl border border-slate-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
+
+                    <div class="text-4xl mb-4">📝</div>
+
+                    <h3 class="text-xl font-bold text-slate-800">
+                        Manage Questions
+                    </h3>
+
+                    <p class="text-slate-500 text-sm mt-2">
+                        Add, view and delete quiz questions.
+                    </p>
+
+                    <span class="inline-block mt-5 text-blue-600 font-semibold">
+                        Manage Questions →
+                    </span>
+
+                </a>
+
+                <!-- Manage Categories -->
+                <a href="manage-categories.html"
+                    class="block bg-white p-6 rounded-xl border border-slate-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
+
+                    <div class="text-4xl mb-4">📚</div>
+
+                    <h3 class="text-xl font-bold text-slate-800">
+                        Manage Categories
+                    </h3>
+
+                    <p class="text-slate-500 text-sm mt-2">
+                        View and manage available quiz subjects.
+                    </p>
+
+                    <span class="inline-block mt-5 text-blue-600 font-semibold">
+                        Manage Categories →
+                    </span>
+
+                </a>
+
+                <!-- Quiz Activity -->
+                <a href="history.html"
+                    class="block bg-white p-6 rounded-xl border border-slate-100 shadow-sm hover:shadow-lg hover:-translate-y-1 transition duration-300">
+
+                    <div class="text-4xl mb-4">📊</div>
+
+                    <h3 class="text-xl font-bold text-slate-800">
+                        Quiz Activity
+                    </h3>
+
+                    <p class="text-slate-500 text-sm mt-2">
+                        View quiz attempts recorded in this browser.
+                    </p>
+
+                    <span class="inline-block mt-5 text-blue-600 font-semibold">
+                        View Activity →
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../js/admin.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+
+</html>

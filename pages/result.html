@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Result | QuizTest</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-slate-50">
+
+    <nav class="bg-white border-b border-slate-200 px-6 py-4">
+        <div class="max-w-5xl mx-auto">
+            <a href="../index.html" class="text-2xl font-bold text-blue-600">
+                QuizTest
+            </a>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-5 py-12">
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8 text-center">
+
+            <div class="text-6xl mb-4">🏆</div>
+
+            <h1 class="text-3xl font-bold text-slate-800">
+                Quiz Completed!
+            </h1>
+
+            <p id="resultMessage" class="text-slate-500 mt-2">
+                Here is your quiz performance.
+            </p>
+
+            <div class="bg-blue-50 rounded-xl p-8 my-8">
+
+                <p class="text-slate-600 font-medium">
+                    Your Final Score
+                </p>
+
+                <h2 id="finalScore" class="text-6xl font-bold text-blue-600 mt-3">
+                    0/5
+                </h2>
+
+                <p id="percentage" class="text-slate-500 mt-3">
+                    0% Accuracy
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+
+                <div class="bg-green-50 p-5 rounded-xl">
+                    <p class="text-green-700 text-sm">Correct Answers</p>
+                    <h3 id="correctAnswers" class="text-3xl font-bold text-green-700 mt-2">0</h3>
+                </div>
+
+                <div class="bg-red-50 p-5 rounded-xl">
+                    <p class="text-red-700 text-sm">Wrong Answers</p>
+                    <h3 id="wrongAnswers" class="text-3xl font-bold text-red-700 mt-2">0</h3>
+                </div>
+
+                <div class="bg-slate-100 p-5 rounded-xl">
+                    <p class="text-slate-600 text-sm">Total Questions</p>
+                    <h3 id="totalQuestions" class="text-3xl font-bold text-slate-700 mt-2">0</h3>
+                </div>
+
+            </div>
+
+            <div class="bg-slate-50 rounded-xl p-5 mb-8 text-left">
+
+                <p class="text-slate-600 text-sm">Category</p>
+                <h3 id="resultCategory" class="font-bold text-slate-800 mb-4">Programming</h3>
+
+                <p class="text-slate-600 text-sm">Difficulty</p>
+                <h3 id="resultDifficulty" class="font-bold text-slate-800">Beginner</h3>
+
+            </div>
+            <!-- Answer Review -->
+            <section class="text-left mt-10">
+
+                <h2 class="text-2xl font-bold text-slate-800 mb-6">
+                    Answer Review
+                </h2>
+
+                <div id="reviewContainer" class="space-y-5"></div>
+
+            </section>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+
+                <button id="retakeBtn" class="bg-blue-600 text-white px-7 py-3 rounded-lg hover:bg-blue-700">
+                    Retake Quiz
+                </button>
+
+                <a href="dashboard.html"
+                    class="border border-slate-300 text-slate-700 px-7 py-3 rounded-lg hover:bg-slate-100">
+                    Back to Dashboard
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="../js/result.js"></script>
+
+</body>
+
+</html>

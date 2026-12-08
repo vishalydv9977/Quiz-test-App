@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Test | Learn & Test Yourself</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navbar -->
+    <header class="bg-white border-b border-slate-100">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+            <a href="index.html" class="text-2xl font-bold text-blue-600">
+                Quiz<span class="text-slate-800">Test.</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-blue-600 font-medium">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="pages/login.html"
+                    class="hidden sm:block px-5 py-2 text-blue-600 font-semibold">
+                    Login
+                </a>
+
+                <a href="pages/register.html"
+                    class="bg-blue-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-blue-700 transition">
+                    Get Started
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="grid md:grid-cols-2 gap-14 items-center">
+
+            <div>
+
+                <span class="inline-block bg-blue-50 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                    Learn. Practice. Improve.
+                </span>
+
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    Test Your Knowledge.
+                    <span class="text-blue-600">Improve Your Skills.</span>
+                </h1>
+
+                <p class="text-slate-500 text-lg leading-relaxed mb-8">
+                    Challenge yourself with interactive quizzes,
+                    explore different subjects and track your
+                    learning progress.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+
+                    <a href="pages/register.html"
+                        class="bg-blue-600 text-white px-7 py-3.5 rounded-xl font-semibold hover:bg-blue-700 transition">
+                        Start Quiz →
+                    </a>
+
+                    <a href="#categories"
+                        class="bg-white border border-slate-200 px-7 py-3.5 rounded-xl font-semibold hover:bg-slate-100 transition">
+                        Explore Categories
+                    </a>
+
+                </div>
+
+                <div class="flex gap-8 mt-12">
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-800">10+</h3>
+                        <p class="text-slate-500 text-sm">Subjects</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-800">100+</h3>
+                        <p class="text-slate-500 text-sm">Questions</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold text-slate-800">24/7</h3>
+                        <p class="text-slate-500 text-sm">Access</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Illustration -->
+            <div class="bg-blue-50 rounded-3xl p-8">
+
+                <div class="bg-white rounded-2xl shadow-lg p-6">
+
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="font-bold text-lg">Quick Quiz Preview</h3>
+                        <span class="text-blue-600 bg-blue-50 px-3 py-1 rounded-full text-sm">
+                            Question 01
+                        </span>
+                    </div>
+
+                    <p class="font-semibold text-lg mb-6">
+                        Which language is used to structure web pages?
+                    </p>
+
+                    <div class="space-y-3">
+
+                        <div class="border border-blue-500 bg-blue-50 p-4 rounded-xl">
+                            HTML
+                        </div>
+
+                        <div class="border border-slate-200 p-4 rounded-xl">
+                            Python
+                        </div>
+
+                        <div class="border border-slate-200 p-4 rounded-xl">
+                            Java
+                        </div>
+
+                        <div class="border border-slate-200 p-4 rounded-xl">
+                            C++
+                        </div>
+
+                    </div>
+
+                    <div class="flex justify-between items-center mt-7">
+                        <span class="text-slate-400 text-sm">01 / 10</span>
+                        <span class="text-blue-600 font-semibold">10:00</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section id="categories" class="max-w-7xl mx-auto px-6 py-16">
+
+        <div class="text-center mb-12">
+            <p class="text-blue-600 font-semibold mb-3">EXPLORE SUBJECTS</p>
+
+            <h2 class="text-3xl md:text-4xl font-bold">
+                Popular Quiz Categories
+            </h2>
+
+            <p class="text-slate-500 mt-4">
+                Choose your subject and start testing your knowledge.
+            </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="category-card">
+                <div class="category-icon">💻</div>
+                <h3>Programming</h3>
+                <p>Test your coding knowledge.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🗄️</div>
+                <h3>Database</h3>
+                <p>Explore DBMS concepts.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🧠</div>
+                <h3>Aptitude</h3>
+                <p>Improve your logical thinking.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features -->
+    <section id="features" class="bg-white py-20">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="text-center mb-12">
+                <p class="text-blue-600 font-semibold mb-3">WHY QUIZ TEST?</p>
+
+                <h2 class="text-3xl md:text-4xl font-bold">
+                    Everything You Need to Learn
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="feature-card">
+                    <div class="text-3xl mb-4">⏱️</div>
+                    <h3>Timed Quizzes</h3>
+                    <p>Challenge yourself with timed quiz sessions.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="text-3xl mb-4">📊</div>
+                    <h3>Instant Results</h3>
+                    <p>Get your score immediately after completing a quiz.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="text-3xl mb-4">📈</div>
+                    <h3>Track Progress</h3>
+                    <p>Understand your performance and improve your skills.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="max-w-7xl mx-auto px-6 py-20 text-center">
+
+        <h2 class="text-3xl font-bold mb-5">
+            Start Your Learning Journey Today
+        </h2>
+
+        <p class="text-slate-500 max-w-2xl mx-auto mb-8">
+            Practice regularly, challenge your knowledge and
+            take a step towards better learning.
+        </p>
+
+        <a href="pages/register.html"
+            class="inline-block bg-blue-600 text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-blue-700 transition">
+            Get Started Now →
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-8">
+
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-4">
+
+            <h3 class="text-xl font-bold">
+                QuizTest.
+            </h3>
+
+            <p class="text-slate-400 text-sm">
+                © 2026 Quiz Test. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

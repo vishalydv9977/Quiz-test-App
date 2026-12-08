@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Questions | QuizTest</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-slate-50">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+
+            <a href="../index.html" class="text-2xl font-bold text-blue-600">
+                QuizTest
+            </a>
+
+            <a href="admin.html"
+                class="text-slate-600 hover:text-blue-600 font-medium">
+                ← Admin Dashboard
+            </a>
+
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+
+        <!-- Heading -->
+        <section class="mb-8">
+            <h1 class="text-3xl font-bold text-slate-800">
+                Manage Questions
+            </h1>
+
+            <p class="text-slate-500 mt-2">
+                Add and manage quiz questions.
+            </p>
+        </section>
+
+        <!-- Add Question Form -->
+        <section class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+
+            <h2 class="text-xl font-bold text-slate-800 mb-6">
+                Add New Question
+            </h2>
+
+            <form id="questionForm">
+
+                <!-- Category and Difficulty -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-600 mb-2">
+                            Select Subject
+                        </label>
+
+                        <select id="questionCategory" required
+                            class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+
+                            <option value="">Choose Subject</option>
+                            <option value="Programming">Programming</option>
+                            <option value="Database">Database</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Aptitude">Aptitude</option>
+
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-600 mb-2">
+                            Select Difficulty
+                        </label>
+
+                        <select id="questionDifficulty" required
+                            class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+
+                            <option value="">Choose Difficulty</option>
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Advanced">Advanced</option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- Question -->
+                <div class="mb-5">
+                    <label class="block text-sm font-medium text-slate-600 mb-2">
+                        Question
+                    </label>
+
+                    <textarea id="questionText" required rows="3"
+                        placeholder="Enter your question..."
+                        class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500"></textarea>
+                </div>
+
+                <!-- Options -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-600 mb-2">
+                            Option 1
+                        </label>
+
+                        <input type="text" id="option1" required
+                            placeholder="Enter option 1"
+                            class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-600 mb-2">
+                            Option 2
+                        </label>
+
+                        <input type="text" id="option2" required
+                            placeholder="Enter option 2"
+                            class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-600 mb-2">
+                            Option 3
+                        </label>
+
+                        <input type="text" id="option3" required
+                            placeholder="Enter option 3"
+                            class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-600 mb-2">
+                            Option 4
+                        </label>
+
+                        <input type="text" id="option4" required
+                            placeholder="Enter option 4"
+                            class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+                    </div>
+
+                </div>
+
+                <!-- Correct Answer -->
+                <div class="mb-6">
+                    <label class="block text-sm font-medium text-slate-600 mb-2">
+                        Correct Answer
+                    </label>
+
+                    <select id="correctAnswer" required
+                        class="w-full border border-slate-300 rounded-lg px-4 py-3 outline-none focus:border-blue-500">
+
+                        <option value="">Select Correct Option</option>
+                        <option value="0">Option 1</option>
+                        <option value="1">Option 2</option>
+                        <option value="2">Option 3</option>
+                        <option value="3">Option 4</option>
+
+                    </select>
+                </div>
+
+                <button type="submit"
+                    class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+                    Add Question
+                </button>
+
+                <p id="formMessage" class="text-sm mt-4"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Questions List -->
+        <section class="mt-10">
+
+            <h2 class="text-2xl font-bold text-slate-800 mb-5">
+                All Questions
+            </h2>
+
+            <div id="questionsList" class="space-y-4"></div>
+
+        </section>
+
+    </main>
+
+    <script src="../js/manage-questions.js"></script>
+
+</body>
+</html>
